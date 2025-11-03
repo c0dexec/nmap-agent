@@ -1,0 +1,7 @@
+dataclasses
+dotenv
+langchain
+langgraph
+langchain-google-genai
+langchain-experimental
+langchain-community
